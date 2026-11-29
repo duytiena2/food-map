@@ -1416,5 +1416,73 @@
       "Quán mới"
     ],
     "date_added": "2026-11-28"
+  },
+  {
+    "id": "chiisai-ramen-go-vap",
+    "name": "Chiisai Ramen (Phạm Văn Đồng - Gò Vấp)",
+    "category": "Món Nhật & Ramen",
+    "city": "Hồ Chí Minh",
+    "district": "Gò Vấp",
+    "address": "370 Đường Phạm Văn Đồng, Phường 1 (Hạnh Thông), Quận Gò Vấp, TP.HCM",
+    "phone": "0937 789 986",
+    "specialties": [
+      "Tonkotsu Ramen (79k)",
+      "Ebi Ramen kem tôm (79k)",
+      "Tantan Men & Akai Miso (79k)",
+      "Mì trộn khô Mazesoba (89k)",
+      "Cơm bò Gyudon / Cơm lươn Nhật (69k - 99k)"
+    ],
+    "price_range": "60.000 - 99.000 VNĐ",
+    "highlights": "Xe mì ramen vỉa hè kiểu yatai Nhật Bản cực chill trên đường Phạm Văn Đồng (Gò Vấp), đạt 4.1-4.2/5 sao từ hơn 330 đánh giá Google Maps. Không gian xe đẩy gỗ, đèn lồng đỏ, bếp mở như góc phố Tokyo về đêm. Thực đơn hơn 20 món ramen, udon, soba, cơm Nhật giá bình dân 60K-99K, có sa tế miso cay miễn phí, mở cửa tối muộn 17:00 - 00:30 hàng ngày.",
+    "images": [
+      "images/chiisai_ramen_go_vap.jpg"
+    ],
+    "source": "Vietinsiders & Google Maps Review",
+    "source_url": "https://vietinsiders.com/places/chiisai-ramen-pham-van-dong-quan-go-vap/",
+    "tags": [
+      "Gò Vấp",
+      "Phạm Văn Đồng",
+      "Ramen",
+      "Món Nhật",
+      "Yatai",
+      "Ăn đêm",
+      "Bình dân",
+      "Quán mới"
+    ],
+    "date_added": "2026-11-29"
+  },
+  {
+    "id": "ram-quang-ngon-binh-thanh",
+    "name": "Ram Quảng Ngon (Hẻm 36 D2 - Bình Thạnh)",
+    "category": "Đặc sản Miền Trung & Ăn vặt",
+    "city": "Hồ Chí Minh",
+    "district": "Bình Thạnh",
+    "address": "55 Hẻm 36 Đường D2 (Nguyễn Gia Trí), Phường 25, Quận Bình Thạnh, TP.HCM",
+    "phone": "0937 619 677",
+    "specialties": [
+      "Ram đập Quảng Ngãi (45k)",
+      "Ram tôm thịt (49k)",
+      "Ram thịt nướng (80k - 135k)",
+      "Bún mắm nêm tai heo / heo quay (39k - 49k)",
+      "Bánh bèo Quảng nóng (5k/chén), Bánh đập (17k)"
+    ],
+    "price_range": "39.000 - 90.000 VNĐ",
+    "highlights": "Quán đặc sản miền Trung núp hẻm D2 (Nguyễn Gia Trí), nổi tiếng với món ram cuốn nhỏ chiên giòn kiểu Quảng Ngãi ăn kèm rau sống, bánh đập và bún mắm nêm đậm vị. Bánh bèo nóng chỉ 5.000đ/chén, phần lớn món dưới 50.000đ, menu có ảnh từng món rõ ràng, rất hợp đi nhóm bạn ăn trưa hoặc ăn chơi buổi chiều. Mở cửa 10:00 - 21:00 hàng ngày.",
+    "images": [
+      "images/ram_quang_ngon_binh_thanh.webp"
+    ],
+    "source": "Vietinsiders & Cộng đồng ẩm thực Bình Thạnh",
+    "source_url": "https://vietinsiders.com/places/ram-quang-ngon-binh-thanh-tphcm/",
+    "tags": [
+      "Bình Thạnh",
+      "Nguyễn Gia Trí",
+      "Ram Quảng Ngãi",
+      "Bún mắm nêm",
+      "Bánh bèo",
+      "Đặc sản miền Trung",
+      "Bình dân",
+      "Quán mới"
+    ],
+    "date_added": "2026-11-29"
   }
 ]

@@ -543,3 +543,27 @@ Kho lưu trữ các quán ăn, món ngon, review thực tế thu thập hàng ng
 * **Đánh giá & Điểm nổi bật:** Quán izakaya chuẩn phong cách phố ẩm thực Nhật Bản trên đường Nguyễn Gia Trí (Bình Thạnh), đạt 4.9/5 sao từ 764 đánh giá trên Google Maps. Không gian ấm cúng tái hiện con phố Yokocho với quầy bar tương tác cùng đầu bếp, bàn nhóm và chỗ ngồi ngoài trời. Món ăn chuẩn vị từ yakitori nướng than, sashimi tươi đến karaage giòn tan, mở cửa muộn 11:00 - 00:00 hàng ngày.
 * **Nguồn review & Link bài viết:** [Facebook, Vietinsiders & Google Maps Review](https://vietinsiders.com/places/utage-yokocho-binh-thanh/)
 * **Tags:** `#Bình Thạnh`, `#Nguyễn Gia Trí`, `#Izakaya`, `#Món Nhật`, `#Yakitori`, `#Sashimi`, `#Ăn đêm`, `#Quán mới`
+
+---
+
+## 47. Chiisai Ramen (Phạm Văn Đồng - Gò Vấp)
+![Chiisai Ramen - Gò Vấp](images/chiisai_ramen_go_vap.jpg)
+* **Địa chỉ:** 370 Đường Phạm Văn Đồng, Phường 1 (Hạnh Thông), Quận Gò Vấp, TP.HCM
+* **Hotline:** 0937 789 986
+* **Món chính / Must-try:** Tonkotsu Ramen (79k), Ebi Ramen kem tôm (79k), Tantan Men & Akai Miso (79k), Mì trộn khô Mazesoba (89k), Cơm bò Gyudon / Cơm lươn Nhật (69k - 99k)
+* **Giá cả:** 60.000 - 99.000 VNĐ
+* **Đánh giá & Điểm nổi bật:** Xe mì ramen vỉa hè kiểu yatai Nhật Bản cực chill trên đường Phạm Văn Đồng (Gò Vấp), đạt 4.1-4.2/5 sao từ hơn 330 đánh giá Google Maps. Không gian xe đẩy gỗ, đèn lồng đỏ, bếp mở như góc phố Tokyo về đêm. Thực đơn hơn 20 món ramen, udon, soba, cơm Nhật giá bình dân 60K-99K, có sa tế miso cay miễn phí, mở cửa tối muộn 17:00 - 00:30 hàng ngày.
+* **Nguồn review & Link bài viết:** [Vietinsiders & Google Maps Review](https://vietinsiders.com/places/chiisai-ramen-pham-van-dong-quan-go-vap/)
+* **Tags:** `#Gò Vấp`, `#Phạm Văn Đồng`, `#Ramen`, `#Món Nhật`, `#Yatai`, `#Ăn đêm`, `#Bình dân`, `#Quán mới`
+
+---
+
+## 48. Ram Quảng Ngon (Hẻm 36 D2 - Bình Thạnh)
+![Ram Quảng Ngon - Bình Thạnh](images/ram_quang_ngon_binh_thanh.webp)
+* **Địa chỉ:** 55 Hẻm 36 Đường D2 (Nguyễn Gia Trí), Phường 25, Quận Bình Thạnh, TP.HCM
+* **Hotline:** 0937 619 677
+* **Món chính / Must-try:** Ram đập Quảng Ngãi (45k), Ram tôm thịt (49k), Ram thịt nướng (80k - 135k), Bún mắm nêm tai heo / heo quay (39k - 49k), Bánh bèo Quảng nóng (5k/chén), Bánh đập (17k)
+* **Giá cả:** 39.000 - 90.000 VNĐ
+* **Đánh giá & Điểm nổi bật:** Quán đặc sản miền Trung núp hẻm D2 (Nguyễn Gia Trí), nổi tiếng với món ram cuốn nhỏ chiên giòn kiểu Quảng Ngãi ăn kèm rau sống, bánh đập và bún mắm nêm đậm vị. Bánh bèo nóng chỉ 5.000đ/chén, phần lớn món dưới 50.000đ, menu có ảnh từng món rõ ràng, rất hợp đi nhóm bạn ăn trưa hoặc ăn chơi buổi chiều. Mở cửa 10:00 - 21:00 hàng ngày.
+* **Nguồn review & Link bài viết:** [Vietinsiders & Cộng đồng ẩm thực Bình Thạnh](https://vietinsiders.com/places/ram-quang-ngon-binh-thanh-tphcm/)
+* **Tags:** `#Bình Thạnh`, `#Nguyễn Gia Trí`, `#Ram Quảng Ngãi`, `#Bún mắm nêm`, `#Bánh bèo`, `#Đặc sản miền Trung`, `#Bình dân`, `#Quán mới`
