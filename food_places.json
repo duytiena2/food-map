@@ -1484,5 +1484,71 @@
       "Quán mới"
     ],
     "date_added": "2026-11-29"
+  },
+  {
+    "id": "bun-bo-hue-to-gia-go-vap",
+    "name": "Bún Bò Huế Tô Gia (Quang Trung - Gò Vấp)",
+    "category": "Món nước & Bún bò",
+    "city": "Hồ Chí Minh",
+    "district": "Gò Vấp",
+    "address": "417/49/18 Quang Trung, Phường 10, Quận Gò Vấp, TP.HCM",
+    "phone": "0906 921 068",
+    "specialties": [
+      "Bún bò Huế (nạm, gân, chả, sụn bò)",
+      "Bún giò heo tươi",
+      "Mì tươi & Hoành thánh",
+      "Hủ tiếu"
+    ],
+    "price_range": "35.000 - 55.000 VNĐ",
+    "highlights": "Quán bún bò Huế núp hẻm Quang Trung được cộng đồng Threads (@gnhpnyul) khen ngợi hết lời vì không seeding, đạt 5.0/5 sao trên Google Maps. Nước dùng gia truyền đậm mùi sả ớt thơm béo, dùng 100% thịt bò, giò heo, sụn bò tươi không hàng đông lạnh. Ngoài bún bò còn có mì tươi, hoành thánh, hủ tiếu. Mở cửa 06:00 - 21:00 hàng ngày.",
+    "images": [
+      "images/bun_bo_hue_to_gia_go_vap.jpg"
+    ],
+    "source": "Threads (@gnhpnyul) & Địa Điểm Ăn Uống",
+    "source_url": "https://www.threads.com/@gnhpnyul/post/DgSUjQYkcTv/",
+    "tags": [
+      "Gò Vấp",
+      "Quang Trung",
+      "Bún bò Huế",
+      "Ăn sáng",
+      "Núp hẻm",
+      "Bình dân",
+      "Quán mới"
+    ],
+    "date_added": "2026-11-30"
+  },
+  {
+    "id": "pickles-eatery-binh-thanh",
+    "name": "Pickles Eatery (Nguyễn Công Trứ - Bình Thạnh)",
+    "category": "Bistro & Wine Bar",
+    "city": "Hồ Chí Minh",
+    "district": "Bình Thạnh",
+    "address": "83 Nguyễn Công Trứ, Phường 19, Quận Bình Thạnh, TP.HCM",
+    "phone": "0931 117 599",
+    "specialties": [
+      "Tủy bò nướng than & Tartare bò",
+      "Mini Burgers",
+      "Ức vịt nướng & Má heo quay sốt mango gremolata",
+      "Bánh Tart cà chua & Pasta homemade",
+      "Đồ chua (Pickles) nhà làm & Vang hữu cơ"
+    ],
+    "price_range": "200.000 - 500.000 VNĐ",
+    "highlights": "Nhà hàng Bistro & Wine Bar phong cách Pháp - Địa Trung Hải nổi tiếng trên Threads (@cafehoppersaigon), đạt 5.0/5 sao từ 56 đánh giá trên Tripadvisor (#205/5085 nhà hàng tại TP.HCM) và 9/10 từ Saigon Scene. Tọa lạc trong hai căn nhà phố cổ 2 tầng ấm cúng gần khu Phạm Viết Chánh, nổi bật với các món chia sẻ như tủy bò nướng than, mini burgers, ức vịt nướng và hơn 100 loại vang hữu cơ. Mở cửa 16:30 - 23:30 hàng ngày.",
+    "images": [
+      "images/pickles_eatery_binh_thanh.jpg"
+    ],
+    "source": "Threads (@cafehoppersaigon), Tripadvisor & Saigon Scene",
+    "source_url": "https://www.threads.com/@cafehoppersaigon/post/C7f4mHEP3km",
+    "tags": [
+      "Bình Thạnh",
+      "Nguyễn Công Trứ",
+      "Bistro",
+      "Wine Bar",
+      "Hẹn hò",
+      "Tủy bò",
+      "Món Âu",
+      "Quán mới"
+    ],
+    "date_added": "2026-11-30"
   }
 ]

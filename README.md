@@ -567,3 +567,27 @@ Kho lưu trữ các quán ăn, món ngon, review thực tế thu thập hàng ng
 * **Đánh giá & Điểm nổi bật:** Quán đặc sản miền Trung núp hẻm D2 (Nguyễn Gia Trí), nổi tiếng với món ram cuốn nhỏ chiên giòn kiểu Quảng Ngãi ăn kèm rau sống, bánh đập và bún mắm nêm đậm vị. Bánh bèo nóng chỉ 5.000đ/chén, phần lớn món dưới 50.000đ, menu có ảnh từng món rõ ràng, rất hợp đi nhóm bạn ăn trưa hoặc ăn chơi buổi chiều. Mở cửa 10:00 - 21:00 hàng ngày.
 * **Nguồn review & Link bài viết:** [Vietinsiders & Cộng đồng ẩm thực Bình Thạnh](https://vietinsiders.com/places/ram-quang-ngon-binh-thanh-tphcm/)
 * **Tags:** `#Bình Thạnh`, `#Nguyễn Gia Trí`, `#Ram Quảng Ngãi`, `#Bún mắm nêm`, `#Bánh bèo`, `#Đặc sản miền Trung`, `#Bình dân`, `#Quán mới`
+
+---
+
+## 49. Bún Bò Huế Tô Gia (Quang Trung - Gò Vấp)
+![Bún Bò Huế Tô Gia - Gò Vấp](images/bun_bo_hue_to_gia_go_vap.jpg)
+* **Địa chỉ:** 417/49/18 Quang Trung, Phường 10, Quận Gò Vấp, TP.HCM
+* **Hotline:** 0906 921 068
+* **Món chính / Must-try:** Bún bò Huế (nạm, gân, chả, sụn bò), Bún giò heo tươi, Mì tươi & Hoành thánh, Hủ tiếu
+* **Giá cả:** 35.000 - 55.000 VNĐ
+* **Đánh giá & Điểm nổi bật:** Quán bún bò Huế núp hẻm Quang Trung được cộng đồng Threads (@gnhpnyul) khen ngợi hết lời vì không seeding, đạt 5.0/5 sao trên Google Maps. Nước dùng gia truyền đậm mùi sả ớt thơm béo, dùng 100% thịt bò, giò heo, sụn bò tươi không hàng đông lạnh. Ngoài bún bò còn có mì tươi, hoành thánh, hủ tiếu. Mở cửa 06:00 - 21:00 hàng ngày.
+* **Nguồn review & Link bài viết:** [Threads (@gnhpnyul) & Địa Điểm Ăn Uống](https://www.threads.com/@gnhpnyul/post/DgSUjQYkcTv/)
+* **Tags:** `#Gò Vấp`, `#Quang Trung`, `#Bún bò Huế`, `#Ăn sáng`, `#Núp hẻm`, `#Bình dân`, `#Quán mới`
+
+---
+
+## 50. Pickles Eatery (Nguyễn Công Trứ - Bình Thạnh)
+![Pickles Eatery - Bình Thạnh](images/pickles_eatery_binh_thanh.jpg)
+* **Địa chỉ:** 83 Nguyễn Công Trứ, Phường 19, Quận Bình Thạnh, TP.HCM
+* **Hotline:** 0931 117 599
+* **Món chính / Must-try:** Tủy bò nướng than & Tartare bò, Mini Burgers, Ức vịt nướng & Má heo quay sốt mango gremolata, Bánh Tart cà chua & Pasta homemade, Đồ chua (Pickles) nhà làm & Vang hữu cơ
+* **Giá cả:** 200.000 - 500.000 VNĐ
+* **Đánh giá & Điểm nổi bật:** Nhà hàng Bistro & Wine Bar phong cách Pháp - Địa Trung Hải nổi tiếng trên Threads (@cafehoppersaigon), đạt 5.0/5 sao từ 56 đánh giá trên Tripadvisor (#205/5085 nhà hàng tại TP.HCM) và 9/10 từ Saigon Scene. Tọa lạc trong hai căn nhà phố cổ 2 tầng ấm cúng gần khu Phạm Viết Chánh, nổi bật với các món chia sẻ như tủy bò nướng than, mini burgers, ức vịt nướng và hơn 100 loại vang hữu cơ. Mở cửa 16:30 - 23:30 hàng ngày.
+* **Nguồn review & Link bài viết:** [Threads (@cafehoppersaigon), Tripadvisor & Saigon Scene](https://www.threads.com/@cafehoppersaigon/post/C7f4mHEP3km)
+* **Tags:** `#Bình Thạnh`, `#Nguyễn Công Trứ`, `#Bistro`, `#Wine Bar`, `#Hẹn hò`, `#Tủy bò`, `#Món Âu`, `#Quán mới`
