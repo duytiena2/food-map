@@ -1550,5 +1550,71 @@
       "Quán mới"
     ],
     "date_added": "2026-11-30"
+  },
+  {
+    "id": "xuong-mi-quoc-te-phu-nhuan",
+    "name": "Xưởng Mì Quốc Tế (Huỳnh Văn Bánh - Phú Nhuận)",
+    "category": "Mì thủ công & Món Hoa",
+    "city": "Hồ Chí Minh",
+    "district": "Phú Nhuận",
+    "address": "525/72 Đường Huỳnh Văn Bánh, Phường 13, Quận Phú Nhuận, TP.HCM",
+    "phone": "Chưa cập nhật",
+    "specialties": [
+      "Mì sốt cua (120k)",
+      "Mì vịt quay (90k)",
+      "Mì hải sản (85k)",
+      "Mì xá xíu (80k)",
+      "Mì bò kho (75k)",
+      "Mì gà xé (70k)"
+    ],
+    "price_range": "70.000 - 120.000 VNĐ",
+    "highlights": "Quán mì làm tay nhỏ núp hẻm 525 Huỳnh Văn Bánh (Phú Nhuận), nổi bật với quy trình kéo sợi mì thủ công ngay trước cửa. Sợi mì tươi dai, nước dùng đậm đà, đặc trưng nhất là món mì sốt cua (120K) hòa quyện thịt cua. Món ra nhanh (5-10 phút), phục vụ niềm nở, khẩu phần vừa đủ ấm bụng. Mở cửa 16:30 - 22:00 hàng ngày.",
+    "images": [
+      "images/xuong_mi_quoc_te_phu_nhuan.webp"
+    ],
+    "source": "Vietinsiders & Cộng đồng ẩm thực Phú Nhuận",
+    "source_url": "https://vietinsiders.com/places/xuong-mi-quoc-te-phu-nhuan/",
+    "tags": [
+      "Phú Nhuận",
+      "Huỳnh Văn Bánh",
+      "Mì kéo tay",
+      "Mì sốt cua",
+      "Núp hẻm",
+      "Quán mới"
+    ],
+    "date_added": "2026-12-01"
+  },
+  {
+    "id": "tiem-lau-nha-an-q12",
+    "name": "Tiệm Lẩu Nhà An (Nguyễn Văn Quá - Quận 12)",
+    "category": "Lẩu & Món nhậu bình dân",
+    "city": "Hồ Chí Minh",
+    "district": "Quận 12",
+    "address": "601 Đường Nguyễn Văn Quá, Phường Đông Hưng Thuận, Quận 12, TP.HCM",
+    "phone": "0921 476 400",
+    "specialties": [
+      "Lẩu cá (69k - 99k)",
+      "Lẩu Thái (99k - 149k)",
+      "Lẩu mắm (99k - 149k)",
+      "Cá chiên, mực chiên, tôm nướng (30k - 70k)"
+    ],
+    "price_range": "69.000 - 150.000 VNĐ",
+    "highlights": "Quán lẩu bình dân nổi tiếng trên đường Nguyễn Văn Quá (Quận 12), không gian dân dã, thoải mái rất hợp tụ tập bạn bè. Nổi bật với lẩu cá chỉ từ 69K (phần nhỏ) - 99K (phần lớn), cùng lẩu Thái, lẩu mắm (99K - 149K) và các món ăn kèm như cá chiên, mực chiên, tôm nướng giá mềm 30K - 70K.",
+    "images": [
+      "images/tiem_lau_nha_an_q12.webp"
+    ],
+    "source": "Vietinsiders & Cộng đồng ẩm thực Quận 12",
+    "source_url": "https://vietinsiders.com/places/tiem-lau-nha-an/",
+    "tags": [
+      "Quận 12",
+      "Nguyễn Văn Quá",
+      "Lẩu cá",
+      "Lẩu Thái",
+      "Lẩu mắm",
+      "Bình dân",
+      "Tụ tập bạn bè",
+      "Quán mới"
+    ],
+    "date_added": "2026-12-01"
   }
 ]

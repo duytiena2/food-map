@@ -591,3 +591,27 @@ Kho lưu trữ các quán ăn, món ngon, review thực tế thu thập hàng ng
 * **Đánh giá & Điểm nổi bật:** Nhà hàng Bistro & Wine Bar phong cách Pháp - Địa Trung Hải nổi tiếng trên Threads (@cafehoppersaigon), đạt 5.0/5 sao từ 56 đánh giá trên Tripadvisor (#205/5085 nhà hàng tại TP.HCM) và 9/10 từ Saigon Scene. Tọa lạc trong hai căn nhà phố cổ 2 tầng ấm cúng gần khu Phạm Viết Chánh, nổi bật với các món chia sẻ như tủy bò nướng than, mini burgers, ức vịt nướng và hơn 100 loại vang hữu cơ. Mở cửa 16:30 - 23:30 hàng ngày.
 * **Nguồn review & Link bài viết:** [Threads (@cafehoppersaigon), Tripadvisor & Saigon Scene](https://www.threads.com/@cafehoppersaigon/post/C7f4mHEP3km)
 * **Tags:** `#Bình Thạnh`, `#Nguyễn Công Trứ`, `#Bistro`, `#Wine Bar`, `#Hẹn hò`, `#Tủy bò`, `#Món Âu`, `#Quán mới`
+
+---
+
+## 51. Xưởng Mì Quốc Tế (Huỳnh Văn Bánh - Phú Nhuận)
+![Xưởng Mì Quốc Tế - Phú Nhuận](images/xuong_mi_quoc_te_phu_nhuan.webp)
+* **Địa chỉ:** 525/72 Đường Huỳnh Văn Bánh, Phường 13, Quận Phú Nhuận, TP.HCM
+* **Hotline:** Chưa cập nhật
+* **Món chính / Must-try:** Mì sốt cua (120k), Mì vịt quay (90k), Mì hải sản (85k), Mì xá xíu (80k), Mì bò kho (75k), Mì gà xé (70k)
+* **Giá cả:** 70.000 - 120.000 VNĐ
+* **Đánh giá & Điểm nổi bật:** Quán mì làm tay nhỏ núp hẻm 525 Huỳnh Văn Bánh (Phú Nhuận), nổi bật với quy trình kéo sợi mì thủ công ngay trước cửa. Sợi mì tươi dai, nước dùng đậm đà, đặc trưng nhất là món mì sốt cua (120K) hòa quyện thịt cua. Món ra nhanh (5-10 phút), phục vụ niềm nở, khẩu phần vừa đủ ấm bụng. Mở cửa 16:30 - 22:00 hàng ngày.
+* **Nguồn review & Link bài viết:** [Vietinsiders & Cộng đồng ẩm thực Phú Nhuận](https://vietinsiders.com/places/xuong-mi-quoc-te-phu-nhuan/)
+* **Tags:** `#Phú Nhuận`, `#Huỳnh Văn Bánh`, `#Mì kéo tay`, `#Mì sốt cua`, `#Núp hẻm`, `#Quán mới`
+
+---
+
+## 52. Tiệm Lẩu Nhà An (Nguyễn Văn Quá - Quận 12)
+![Tiệm Lẩu Nhà An - Quận 12](images/tiem_lau_nha_an_q12.webp)
+* **Địa chỉ:** 601 Đường Nguyễn Văn Quá, Phường Đông Hưng Thuận, Quận 12, TP.HCM
+* **Hotline:** 0921 476 400
+* **Món chính / Must-try:** Lẩu cá (69k - 99k), Lẩu Thái (99k - 149k), Lẩu mắm (99k - 149k), Cá chiên, mực chiên, tôm nướng (30k - 70k)
+* **Giá cả:** 69.000 - 150.000 VNĐ
+* **Đánh giá & Điểm nổi bật:** Quán lẩu bình dân nổi tiếng trên đường Nguyễn Văn Quá (Quận 12), không gian dân dã, thoải mái rất hợp tụ tập bạn bè. Nổi bật với lẩu cá chỉ từ 69K (phần nhỏ) - 99K (phần lớn), cùng lẩu Thái, lẩu mắm (99K - 149K) và các món ăn kèm như cá chiên, mực chiên, tôm nướng giá mềm 30K - 70K.
+* **Nguồn review & Link bài viết:** [Vietinsiders & Cộng đồng ẩm thực Quận 12](https://vietinsiders.com/places/tiem-lau-nha-an/)
+* **Tags:** `#Quận 12`, `#Nguyễn Văn Quá`, `#Lẩu cá`, `#Lẩu Thái`, `#Lẩu mắm`, `#Bình dân`, `#Tụ tập bạn bè`, `#Quán mới`
