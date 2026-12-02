@@ -1616,5 +1616,69 @@
       "Quán mới"
     ],
     "date_added": "2026-12-01"
+  },
+  {
+    "id": "bhc-chicken-vincom-phan-van-tri-go-vap",
+    "name": "BHC Chicken (Vincom Plaza Phan Văn Trị - Gò Vấp)",
+    "category": "Gà rán Hàn Quốc & Ăn vặt",
+    "city": "Hồ Chí Minh",
+    "district": "Gò Vấp",
+    "address": "Lầu 3, Vincom Plaza Phan Văn Trị, Đường Phan Văn Trị, Phường 7, Quận Gò Vấp, TP.HCM",
+    "phone": "Chưa cập nhật",
+    "specialties": [
+      "Gà phủ phô mai Bburinkle (49k/miếng, set 6 miếng 285k)",
+      "Bburinkle Cheese Balls",
+      "Gà sốt Macho King",
+      "Gà sốt Yangnyeom",
+      "Tteokbokki / Rabokki (95k - 125k)"
+    ],
+    "price_range": "129.000 - 285.000 VNĐ",
+    "highlights": "Thương hiệu gà rán Hàn Quốc đình đám với chi nhánh đầu tiên tại Việt Nam đặt tại Vincom Phan Văn Trị (Gò Vấp), gây sốt trên TikTok và Threads với cảnh xếp hàng đông nghẹt. Nổi bật nhất là gà phủ bột phô mai Bburinkle giòn rụm chấm sốt sữa chua phô mai béo thanh và bánh phô mai Cheese Ball kéo sợi. Nên đi khung 10h-11h hoặc 14h30-16h30 ngày thường hoặc đặt bàn trước qua Fanpage để tránh chờ lâu.",
+    "images": [
+      "images/bhc_chicken_go_vap.jpg"
+    ],
+    "source": "Threads / TikTok viral & Co.op Online",
+    "source_url": "https://cooponline.vn/tin-tuc/ga-ran-bhc-viet-nam/",
+    "tags": [
+      "Gò Vấp",
+      "Phan Văn Trị",
+      "Vincom",
+      "Gà rán Hàn Quốc",
+      "BHC Chicken",
+      "Phô mai",
+      "Viral MXH",
+      "Quán mới"
+    ],
+    "date_added": "2026-12-02"
+  },
+  {
+    "id": "bo-ne-trinh-tran-huy-lieu-phu-nhuan",
+    "name": "Bò Né Trịnh (Trần Huy Liệu - Phú Nhuận)",
+    "category": "Bò Bít Tết & Bò Né",
+    "city": "Hồ Chí Minh",
+    "district": "Phú Nhuận",
+    "address": "64 Trần Huy Liệu, Phường 12, Quận Phú Nhuận, TP.HCM",
+    "phone": "Chưa cập nhật",
+    "specialties": [
+      "Bò né trứng (55k)",
+      "Bò né pate / xíu mại / xúc xích / cá (62k - 95k)",
+      "Bánh mì chấm sốt"
+    ],
+    "price_range": "55.000 - 95.000 VNĐ",
+    "highlights": "Quán bò né quen thuộc được đánh giá 8/10 trên Vietinsiders ngay gần ngã tư Trần Huy Liệu - Nguyễn Văn Trỗi (đối diện công viên Phú Nhuận). Không gian 2 lầu vintage ấm cúng (lầu trên rộng và yên tĩnh hơn, hợp ngồi lâu), thịt bò mềm, trứng ốp la vàng ươm ăn kèm bánh mì giòn rụm. Mở cửa 9:00 - 22:00 hàng ngày.",
+    "images": [
+      "images/bo_ne_trinh_phu_nhuan.webp"
+    ],
+    "source": "Vietinsiders & Cộng đồng ẩm thực Phú Nhuận",
+    "source_url": "https://vietinsiders.com/places/bo-ne-trinh-tran-huy-lieu-quan-phu-nhuan-tphcm/",
+    "tags": [
+      "Phú Nhuận",
+      "Trần Huy Liệu",
+      "Bò né",
+      "Ăn sáng",
+      "Bình dân",
+      "Quán mới"
+    ],
+    "date_added": "2026-12-02"
   }
 ]

@@ -615,3 +615,27 @@ Kho lưu trữ các quán ăn, món ngon, review thực tế thu thập hàng ng
 * **Đánh giá & Điểm nổi bật:** Quán lẩu bình dân nổi tiếng trên đường Nguyễn Văn Quá (Quận 12), không gian dân dã, thoải mái rất hợp tụ tập bạn bè. Nổi bật với lẩu cá chỉ từ 69K (phần nhỏ) - 99K (phần lớn), cùng lẩu Thái, lẩu mắm (99K - 149K) và các món ăn kèm như cá chiên, mực chiên, tôm nướng giá mềm 30K - 70K.
 * **Nguồn review & Link bài viết:** [Vietinsiders & Cộng đồng ẩm thực Quận 12](https://vietinsiders.com/places/tiem-lau-nha-an/)
 * **Tags:** `#Quận 12`, `#Nguyễn Văn Quá`, `#Lẩu cá`, `#Lẩu Thái`, `#Lẩu mắm`, `#Bình dân`, `#Tụ tập bạn bè`, `#Quán mới`
+
+---
+
+## 53. BHC Chicken (Vincom Plaza Phan Văn Trị - Gò Vấp)
+![BHC Chicken - Gò Vấp](images/bhc_chicken_go_vap.jpg)
+* **Địa chỉ:** Lầu 3, Vincom Plaza Phan Văn Trị, Đường Phan Văn Trị, Phường 7, Quận Gò Vấp, TP.HCM
+* **Hotline:** Chưa cập nhật
+* **Món chính / Must-try:** Gà phủ phô mai Bburinkle (49k/miếng, set 6 miếng 285k), Bburinkle Cheese Balls, Gà sốt Macho King, Gà sốt Yangnyeom, Tteokbokki / Rabokki (95k - 125k)
+* **Giá cả:** 129.000 - 285.000 VNĐ
+* **Đánh giá & Điểm nổi bật:** Thương hiệu gà rán Hàn Quốc đình đám với chi nhánh đầu tiên tại Việt Nam đặt tại Vincom Phan Văn Trị (Gò Vấp), gây sốt trên TikTok và Threads với cảnh xếp hàng đông nghẹt. Nổi bật nhất là gà phủ bột phô mai Bburinkle giòn rụm chấm sốt sữa chua phô mai béo thanh và bánh phô mai Cheese Ball kéo sợi. Nên đi khung 10h-11h hoặc 14h30-16h30 ngày thường hoặc đặt bàn trước qua Fanpage để tránh chờ lâu.
+* **Nguồn review & Link bài viết:** [Threads / TikTok viral & Co.op Online](https://cooponline.vn/tin-tuc/ga-ran-bhc-viet-nam/)
+* **Tags:** `#Gò Vấp`, `#Phan Văn Trị`, `#Vincom`, `#Gà rán Hàn Quốc`, `#BHC Chicken`, `#Phô mai`, `#Viral MXH`, `#Quán mới`
+
+---
+
+## 54. Bò Né Trịnh (Trần Huy Liệu - Phú Nhuận)
+![Bò Né Trịnh - Phú Nhuận](images/bo_ne_trinh_phu_nhuan.webp)
+* **Địa chỉ:** 64 Trần Huy Liệu, Phường 12, Quận Phú Nhuận, TP.HCM
+* **Hotline:** Chưa cập nhật
+* **Món chính / Must-try:** Bò né trứng (55k), Bò né pate / xíu mại / xúc xích / cá (62k - 95k), Bánh mì chấm sốt
+* **Giá cả:** 55.000 - 95.000 VNĐ
+* **Đánh giá & Điểm nổi bật:** Quán bò né quen thuộc được đánh giá 8/10 trên Vietinsiders ngay gần ngã tư Trần Huy Liệu - Nguyễn Văn Trỗi (đối diện công viên Phú Nhuận). Không gian 2 lầu vintage ấm cúng (lầu trên rộng và yên tĩnh hơn, hợp ngồi lâu), thịt bò mềm, trứng ốp la vàng ươm ăn kèm bánh mì giòn rụm. Mở cửa 9:00 - 22:00 hàng ngày.
+* **Nguồn review & Link bài viết:** [Vietinsiders & Cộng đồng ẩm thực Phú Nhuận](https://vietinsiders.com/places/bo-ne-trinh-tran-huy-lieu-quan-phu-nhuan-tphcm/)
+* **Tags:** `#Phú Nhuận`, `#Trần Huy Liệu`, `#Bò né`, `#Ăn sáng`, `#Bình dân`, `#Quán mới`
