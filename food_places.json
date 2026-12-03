@@ -1680,5 +1680,70 @@
       "Quán mới"
     ],
     "date_added": "2026-12-02"
+  },
+  {
+    "id": "latam-kitchen-dao-duy-anh-phu-nhuan",
+    "name": "Latẩm Kitchen - Bánh Giò & Bánh Đúc Nóng (Đào Duy Anh - Phú Nhuận)",
+    "category": "Đặc sản Miền Bắc & Ăn vặt",
+    "city": "Hồ Chí Minh",
+    "district": "Phú Nhuận",
+    "address": "12/19 Đào Duy Anh, Phường 9 (P. Đức Nhuận), Quận Phú Nhuận, TP.HCM",
+    "phone": "0703 404 437",
+    "specialties": [
+      "Bánh đúc nóng xốt tôm (98k - 109k)",
+      "Bánh giò full topping (72k - 78k)",
+      "Bánh đúc nóng 4 cút / trứng muối (65.5k - 68.8k)",
+      "Nem chua rán phô mai & Chả cốm phô mai (63.7k - 70.8k)",
+      "Sữa chua cốm xanh / nếp cẩm nhà làm (29k)"
+    ],
+    "price_range": "29.000 - 109.000 VNĐ",
+    "highlights": "Tiệm đồ ăn vặt chuẩn vị Bắc đang viral trên Threads (@latam.kitchen) với gần 7.000 followers và được đánh giá 4.9/5 sao (174+ reviews trên Google Maps, 4.8⭐ trên GrabFood). Nổi bật nhất là bánh đúc nóng xốt tôm đậm đà ăn kèm thịt xào, tôm áp chảo và bánh giò ú nụ nặng hơn 200g full topping chả cốm, nem chua rán. Mở cửa 07:30 - 20:00 hàng ngày.",
+    "images": [
+      "images/latam_kitchen_phu_nhuan.jpg"
+    ],
+    "source": "Threads (@latam.kitchen) & Google Maps / GrabFood",
+    "source_url": "https://www.threads.com/@latam.kitchen",
+    "tags": [
+      "Phú Nhuận",
+      "Đào Duy Anh",
+      "Bánh giò",
+      "Bánh đúc nóng",
+      "Món Bắc",
+      "Viral Threads",
+      "Quán mới"
+    ],
+    "date_added": "2026-12-03"
+  },
+  {
+    "id": "nabe-suki-quang-trung-go-vap",
+    "name": "Nabe Suki - Buffet Lẩu Nhật 179K (Quang Trung - Gò Vấp)",
+    "category": "Lẩu Nhật & Buffet",
+    "city": "Hồ Chí Minh",
+    "district": "Gò Vấp",
+    "address": "647 Quang Trung, Phường 11 (P. Thông Tây Hội), Quận Gò Vấp, TP.HCM (kế bên Beta Cinema Quang Trung)",
+    "phone": "078 221 72 56",
+    "specialties": [
+      "Buffet lẩu Nhật 179k (>45 món nhúng)",
+      "Ba chỉ bò Mỹ & Hải sản nhúng lẩu",
+      "Trứng Onsen & Viên thả lẩu đa dạng",
+      "Trà sữa Ô Long Sữa Khói / Hồng Trà Cổ Thủ (25k)"
+    ],
+    "price_range": "179.000 VNĐ/người (buffet)",
+    "highlights": "Nhà hàng buffet lẩu Nhật giá bình dân 179k ngay mặt tiền Quang Trung (cạnh Beta Cinema, có thêm chi nhánh 78 Ung Văn Khiêm, Bình Thạnh). Điểm nhấn là thực đơn hơn 45 món nhúng đa dạng, không gian tối giản kiểu Nhật và robot thông minh Bella phục vụ tận bàn cực hút khách check-in. Thường có ưu đãi đi 4 tính tiền 3 khung 11:00 - 16:00 hàng ngày (mở cửa 11:00 - 01:00).",
+    "images": [
+      "images/nabe_suki_go_vap.png"
+    ],
+    "source": "Website Nabe Suki & Cộng đồng ẩm thực Gò Vấp",
+    "source_url": "https://nabesuki.vn/",
+    "tags": [
+      "Gò Vấp",
+      "Quang Trung",
+      "Lẩu Nhật",
+      "Buffet",
+      "Robot phục vụ",
+      "Tụ tập bạn bè",
+      "Quán mới"
+    ],
+    "date_added": "2026-12-03"
   }
 ]

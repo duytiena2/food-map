@@ -639,3 +639,27 @@ Kho lưu trữ các quán ăn, món ngon, review thực tế thu thập hàng ng
 * **Đánh giá & Điểm nổi bật:** Quán bò né quen thuộc được đánh giá 8/10 trên Vietinsiders ngay gần ngã tư Trần Huy Liệu - Nguyễn Văn Trỗi (đối diện công viên Phú Nhuận). Không gian 2 lầu vintage ấm cúng (lầu trên rộng và yên tĩnh hơn, hợp ngồi lâu), thịt bò mềm, trứng ốp la vàng ươm ăn kèm bánh mì giòn rụm. Mở cửa 9:00 - 22:00 hàng ngày.
 * **Nguồn review & Link bài viết:** [Vietinsiders & Cộng đồng ẩm thực Phú Nhuận](https://vietinsiders.com/places/bo-ne-trinh-tran-huy-lieu-quan-phu-nhuan-tphcm/)
 * **Tags:** `#Phú Nhuận`, `#Trần Huy Liệu`, `#Bò né`, `#Ăn sáng`, `#Bình dân`, `#Quán mới`
+
+---
+
+## 55. Latẩm Kitchen - Bánh Giò & Bánh Đúc Nóng (Đào Duy Anh - Phú Nhuận)
+![Latẩm Kitchen - Phú Nhuận](images/latam_kitchen_phu_nhuan.jpg)
+* **Địa chỉ:** 12/19 Đào Duy Anh, Phường 9 (P. Đức Nhuận), Quận Phú Nhuận, TP.HCM
+* **Hotline:** 0703 404 437
+* **Món chính / Must-try:** Bánh đúc nóng xốt tôm (98k - 109k), Bánh giò full topping (72k - 78k), Bánh đúc nóng 4 cút / trứng muối (65.5k - 68.8k), Nem chua rán phô mai & Chả cốm phô mai (63.7k - 70.8k), Sữa chua cốm xanh / nếp cẩm (29k)
+* **Giá cả:** 29.000 - 109.000 VNĐ
+* **Đánh giá & Điểm nổi bật:** Tiệm đồ ăn vặt chuẩn vị Bắc đang viral trên Threads (@latam.kitchen) với gần 7.000 followers và được đánh giá 4.9/5 sao (174+ reviews trên Google Maps, 4.8⭐ trên GrabFood). Nổi bật nhất là bánh đúc nóng xốt tôm đậm đà ăn kèm thịt xào, tôm áp chảo và bánh giò ú nụ nặng hơn 200g full topping chả cốm, nem chua rán. Mở cửa 07:30 - 20:00 hàng ngày.
+* **Nguồn review & Link bài viết:** [Threads (@latam.kitchen) & Google Maps / GrabFood](https://www.threads.com/@latam.kitchen)
+* **Tags:** `#Phú Nhuận`, `#Đào Duy Anh`, `#Bánh giò`, `#Bánh đúc nóng`, `#Món Bắc`, `#Viral Threads`, `#Quán mới`
+
+---
+
+## 56. Nabe Suki - Buffet Lẩu Nhật 179K (Quang Trung - Gò Vấp)
+![Nabe Suki - Gò Vấp](images/nabe_suki_go_vap.png)
+* **Địa chỉ:** 647 Quang Trung, Phường 11 (P. Thông Tây Hội), Quận Gò Vấp, TP.HCM (kế bên Beta Cinema Quang Trung)
+* **Hotline:** 078 221 72 56
+* **Món chính / Must-try:** Buffet lẩu Nhật 179k (>45 món nhúng), Ba chỉ bò Mỹ & Hải sản nhúng lẩu, Trứng Onsen, Trà sữa Ô Long Sữa Khói / Hồng Trà Cổ Thủ (25k)
+* **Giá cả:** 179.000 VNĐ/người (buffet)
+* **Đánh giá & Điểm nổi bật:** Nhà hàng buffet lẩu Nhật giá bình dân 179k ngay mặt tiền Quang Trung (cạnh Beta Cinema, có thêm chi nhánh 78 Ung Văn Khiêm, Bình Thạnh). Điểm nhấn là thực đơn hơn 45 món nhúng đa dạng, không gian tối giản kiểu Nhật và robot thông minh Bella phục vụ tận bàn cực hút khách check-in. Thường có ưu đãi đi 4 tính tiền 3 khung 11:00 - 16:00 hàng ngày (mở cửa 11:00 - 01:00).
+* **Nguồn review & Link bài viết:** [Website Nabe Suki & Cộng đồng ẩm thực Gò Vấp](https://nabesuki.vn/)
+* **Tags:** `#Gò Vấp`, `#Quang Trung`, `#Lẩu Nhật`, `#Buffet`, `#Robot phục vụ`, `#Tụ tập bạn bè`, `#Quán mới`
