@@ -663,3 +663,27 @@ Kho lưu trữ các quán ăn, món ngon, review thực tế thu thập hàng ng
 * **Đánh giá & Điểm nổi bật:** Nhà hàng buffet lẩu Nhật giá bình dân 179k ngay mặt tiền Quang Trung (cạnh Beta Cinema, có thêm chi nhánh 78 Ung Văn Khiêm, Bình Thạnh). Điểm nhấn là thực đơn hơn 45 món nhúng đa dạng, không gian tối giản kiểu Nhật và robot thông minh Bella phục vụ tận bàn cực hút khách check-in. Thường có ưu đãi đi 4 tính tiền 3 khung 11:00 - 16:00 hàng ngày (mở cửa 11:00 - 01:00).
 * **Nguồn review & Link bài viết:** [Website Nabe Suki & Cộng đồng ẩm thực Gò Vấp](https://nabesuki.vn/)
 * **Tags:** `#Gò Vấp`, `#Quang Trung`, `#Lẩu Nhật`, `#Buffet`, `#Robot phục vụ`, `#Tụ tập bạn bè`, `#Quán mới`
+
+---
+
+## 57. Bánh Canh Cua Kim Ngân (Chợ Gò Vấp)
+![Bánh Canh Cua Kim Ngân - Chợ Gò Vấp](images/kim_ngan_banh_canh_cua.jpg)
+* **Địa chỉ:** 28 Trưng Nữ Vương, Phường 4, Quận Gò Vấp, TP.HCM (khu ăn uống chợ Gò Vấp)
+* **Hotline:** 0786 289 259
+* **Món chính / Must-try:** Bánh canh cua thập cẩm, Bánh canh ghẹ, Bánh canh giò heo (miếng giò cỡ đại), Bánh quẩy & bánh tôm ăn kèm
+* **Giá cả:** 45.000 - 100.000 VNĐ (tô thập cẩm 45k - 55k)
+* **Đánh giá & Điểm nổi bật:** Quán bánh canh cua nằm ngay đầu khu ăn uống chợ Gò Vấp, 4.4/5 sao (187 đánh giá Google Maps) và liên tục xuất hiện trong các video "quán ngon Gò Vấp" trên TikTok. Nước lèo hầm xương giò sền sệt, ngọt thanh tự nhiên, không gắt màu điều; topping tràn tô gồm thịt cua Cà Mau đã xào gia vị, ghẹ, tôm, chả cua, trứng cút và huyết. Sợi bánh canh bột lọc mềm dai thấm vị. Lưu ý: chỉ nhận tiền mặt, chỗ đậu xe trước quán hẹp, đông nhất tầm 18h. Mở cửa 07:00 - 21:00.
+* **Nguồn review & Link bài viết:** [TikTok food review, Ghiền Sài Gòn & Google Maps](https://ghiensaigon.com/banh-canh-cua-kim-ngan-cho-go-vap/)
+* **Tags:** `#Gò Vấp`, `#Chợ Gò Vấp`, `#Trưng Nữ Vương`, `#Bánh canh cua`, `#Bánh canh ghẹ`, `#Bình dân`, `#Ăn trưa`
+
+---
+
+## 58. BBQ Garden - Lẩu Nướng Không Khói (Nguyễn Văn Khối - Gò Vấp)
+![BBQ Garden - Gò Vấp](images/bbq_garden_go_vap.jpg)
+* **Địa chỉ:** 108/4 Nguyễn Văn Khối, Phường 9 (P. Thông Tây Hội), Quận Gò Vấp, TP.HCM
+* **Hotline:** 0935 332 211
+* **Món chính / Must-try:** Buffet nướng than (>20 món), Buffet nướng + lẩu (>30 món), Bò tảng sốt phô mai & sốt trứng muối, Lẩu tôm càng 179k, Quầy rau - kim chi & kem tươi miễn phí
+* **Giá cả:** 69.000 - 279.000 VNĐ (buffet 259k - 279k/người)
+* **Đánh giá & Điểm nổi bật:** Quán lẩu nướng than kiểu Đà Lạt giữa Gò Vấp, 4.9/5 sao với hơn 2.700 đánh giá Google Maps, đang được review dồn dập trên Lemon8/TikTok. Hệ thống hút khói tại bàn nên không ám mùi; không gian mở rộng rãi, có chỗ đỗ ô tô. Điểm cộng lớn là quầy rau - kim chi tự lấy miễn phí và kem tráng miệng từ 17h mỗi ngày. Cuối tuần rất đông, nên đặt bàn trước. Mở cửa 11:00 - 23:00.
+* **Nguồn review & Link bài viết:** [Google Maps, Lemon8 & Cộng đồng ẩm thực Gò Vấp](https://lemon8-app.com/mammamcungzit/7222920282145767937?region=vn)
+* **Tags:** `#Gò Vấp`, `#Nguyễn Văn Khối`, `#Lẩu nướng`, `#Buffet`, `#Nướng không khói`, `#Tụ tập bạn bè`, `#Quán mới`

@@ -1745,5 +1745,70 @@
       "Quán mới"
     ],
     "date_added": "2026-12-03"
+  },
+  {
+    "id": "banh-canh-cua-kim-ngan-cho-go-vap",
+    "name": "Bánh Canh Cua Kim Ngân (Chợ Gò Vấp)",
+    "category": "Bánh canh & Món nước",
+    "city": "Hồ Chí Minh",
+    "district": "Gò Vấp",
+    "address": "28 Trưng Nữ Vương, Phường 4, Quận Gò Vấp, TP.HCM (khu ăn uống chợ Gò Vấp)",
+    "phone": "0786 289 259",
+    "specialties": [
+      "Bánh canh cua thập cẩm (cua, chả cua, tôm, trứng cút, huyết)",
+      "Bánh canh ghẹ",
+      "Bánh canh giò heo (miếng giò cỡ đại hầm mềm)",
+      "Bánh quẩy & bánh tôm ăn kèm"
+    ],
+    "price_range": "45.000 - 100.000 VNĐ",
+    "highlights": "Quán bánh canh cua nằm ngay đầu khu ăn uống chợ Gò Vấp, 4.4/5 sao (187 đánh giá Google Maps) và liên tục lên danh sách quán ngon Gò Vấp trên TikTok. Nước lèo hầm xương giò sền sệt, ngọt thanh tự nhiên không gắt màu điều; tô thập cẩm 45-55k topping tràn (thịt cua Cà Mau xào gia vị, ghẹ, tôm, chả cua, trứng cút, huyết), sợi bánh canh bột lọc mềm dai thấm vị. Lưu ý thực tế: chỉ nhận tiền mặt, chỗ đậu xe trước quán hẹp, đông nhất tầm 18h; mở 7:00 - 21:00.",
+    "images": [
+      "images/kim_ngan_banh_canh_cua.jpg"
+    ],
+    "source": "TikTok food review, Ghiền Sài Gòn & Google Maps",
+    "source_url": "https://ghiensaigon.com/banh-canh-cua-kim-ngan-cho-go-vap/",
+    "tags": [
+      "Gò Vấp",
+      "Chợ Gò Vấp",
+      "Trưng Nữ Vương",
+      "Bánh canh cua",
+      "Bánh canh ghẹ",
+      "Bình dân",
+      "Ăn trưa"
+    ],
+    "date_added": "2026-12-04"
+  },
+  {
+    "id": "bbq-garden-lau-nuong-khong-khoi-go-vap",
+    "name": "BBQ Garden - Lẩu Nướng Không Khói (Nguyễn Văn Khối - Gò Vấp)",
+    "category": "Lẩu & Nướng",
+    "city": "Hồ Chí Minh",
+    "district": "Gò Vấp",
+    "address": "108/4 Nguyễn Văn Khối, Phường 9 (P. Thông Tây Hội), Quận Gò Vấp, TP.HCM",
+    "phone": "0935 332 211",
+    "specialties": [
+      "Buffet nướng than (>20 món: bò, heo, gà, hải sản)",
+      "Buffet nướng + lẩu (>30 món, lẩu Thái / lẩu kim chi)",
+      "Bò tảng sốt phô mai & sốt trứng muối",
+      "Lẩu tôm càng 179k",
+      "Quầy rau - kim chi & kem tươi miễn phí từ 17h"
+    ],
+    "price_range": "69.000 - 279.000 VNĐ",
+    "highlights": "Quán lẩu nướng than kiểu Đà Lạt giữa Gò Vấp, 4.9/5 sao với hơn 2.700 đánh giá Google Maps và được review dồn dập trên Lemon8/TikTok. Hệ thống hút khói tại bàn nên không ám mùi, không gian mở rộng rãi có chỗ đỗ ô tô. Đáng tiền nhất là 2 menu buffet 259k-279k (nướng, hoặc nướng + lẩu), kèm quầy rau kim chi tự lấy free và kem tráng miệng từ 17h. Cuối tuần rất đông, nên đặt bàn trước; mở 11:00 - 23:00.",
+    "images": [
+      "images/bbq_garden_go_vap.jpg"
+    ],
+    "source": "Google Maps, Lemon8 & Cộng đồng ẩm thực Gò Vấp",
+    "source_url": "https://lemon8-app.com/mammamcungzit/7222920282145767937?region=vn",
+    "tags": [
+      "Gò Vấp",
+      "Nguyễn Văn Khối",
+      "Lẩu nướng",
+      "Buffet",
+      "Nướng không khói",
+      "Tụ tập bạn bè",
+      "Quán mới"
+    ],
+    "date_added": "2026-12-04"
   }
 ]
